@@ -3,15 +3,13 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=aafiya-01&label=Profile%20views&color=0e75b6&style=flat" alt="aafiya-01" /> </p>
 
-- 🌱 I’m currently learning **Front-end development**
-
 - 📝 I regularly write articles on [https://medium.com/@aafiyachoudhary0805]
 
 - 💬 Ask me about **C++, Python and Machine Learning**
 
 - 📫 How to reach me **aafiyachoudhary0805@gmail.com**
 
-- ⚡ Fun fact **Graphic Designing is my hobby!**
+- ⚡ Fun fact **i love designing agentic workflows!**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
